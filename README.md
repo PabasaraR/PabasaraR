@@ -57,14 +57,19 @@ Interested in understanding network infrastructure, analyzing network traffic, a
 
 ---
 
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PabasaraR/PabasaraR/output/snake-dark.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/PabasaraR/PabasaraR/output/snake.svg">
+  </picture>
+</div>
+
 <div align="center">
 
 *Building software. Understanding networks. Exploring security.*
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PabasaraR/PabasaraR/output/snake-dark.svg">
-  <img alt="snake" src="https://raw.githubusercontent.com/PabasaraR/PabasaraR/output/snake.svg">
-</picture>
 
